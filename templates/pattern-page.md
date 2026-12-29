@@ -31,9 +31,9 @@ flowchart LR
 
 Rank the vulnerability pages that apply (at least two), then list the minimum controls.
 
-1. [Vulnerability](../../securing-ai/vulnerabilities/example.md): why it matters here.
+1. `[Vulnerability](../../securing-ai/vulnerabilities/<page>.md)`: why it matters here.
 
-Minimum controls: [control](../../securing-ai/controls/example.md).
+Minimum controls: `[control](../../securing-ai/controls/<page>.md)`.
 
 ## Implementation examples
 
@@ -43,4 +43,4 @@ Tools appear here as examples only.
 
 ## References
 
-- [Source card](../../references/standards/example.md)
+- `[Source card](../../references/<folder>/<card>.md)`

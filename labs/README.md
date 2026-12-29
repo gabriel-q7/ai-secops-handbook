@@ -13,8 +13,8 @@ Hands-on exercises that reproduce a pattern or a vulnerability. No labs yet; con
 
 ## Candidate labs
 
-- Alert triage over a local SIEM with synthetic alerts, following the
-  [WARDEN thesis](../references/papers/warden-thesis-wazuh-triage.md) design on
-  [Wazuh](../references/tools/wazuh.md).
+- Alert triage over a local SIEM with synthetic alerts on [Wazuh](../references/tools/wazuh.md).
+  The [WARDEN thesis](../references/papers/warden-thesis-wazuh-triage.md) describes such a system,
+  but its card is unverified (PDF not opened), so its design cannot be used until verified.
 - Indirect prompt injection against a threat-intel summarizer, tested with
   [red-teaming tools](../securing-ai/testing/red-teaming-tools.md).

@@ -34,7 +34,7 @@ Three to five sentences in your own words.
 
 ## Where it applies in this repo
 
-- [Page that uses this source](../../path/to/page.md)
+- `[Page that uses this source](../../path/to/page.md)`
 
 ## BibTeX key
 
