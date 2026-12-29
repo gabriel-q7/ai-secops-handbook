@@ -1,0 +1,9 @@
+config:
+  default: true
+  MD013: false        # line length: prose wraps freely; tables would break
+  MD024:
+    siblings_only: true
+  MD033: false        # allow inline HTML comments in templates
+  MD041: false        # source cards start with YAML frontmatter
+ignores:
+  - "node_modules/**"
