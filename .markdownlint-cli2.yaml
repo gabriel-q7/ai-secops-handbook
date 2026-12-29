@@ -5,5 +5,8 @@ config:
     siblings_only: true
   MD033: false        # allow inline HTML comments in templates
   MD041: false        # source cards start with YAML frontmatter
+  MD025:
+    front_matter_title: ""   # cards have a frontmatter title and an H1
+  MD060: false        # table pipe alignment: cosmetic, hard to keep in prose tables
 ignores:
   - "node_modules/**"

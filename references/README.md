@@ -97,4 +97,3 @@ automated access. Neither supports any claim.
 | [promptfoo: LLM evaluation and red-teaming CLI and library](tools/promptfoo.md) | 2026 | D | verified | securing-ai |
 | [PyRIT: Python Risk Identification Tool for generative AI](tools/pyrit.md) | 2026 | D | verified | securing-ai |
 | [Wazuh: open-source security platform (unified XDR and SIEM)](tools/wazuh.md) | 2026 | D | verified | ai-for-security |
-

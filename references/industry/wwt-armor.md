@@ -26,7 +26,7 @@ Security; Data Security; with Resilience as the outcome across them). The SOC ch
 LeMasters; dated 2026-12-03) argues autonomy must be earned tier by tier: deterministic containment first, then
 confidence-tiered autonomous action with independent verification, a circuit breaker and an analyst pull-cord.
 The blog "ARMOR in Practice" (Esposito; dated 2026-08-03,
-https://www.wwt.com/blog/armor-in-practice-a-security-architecture-for-foundation-models) gives a usage-security
+<https://www.wwt.com/blog/armor-in-practice-a-security-architecture-for-foundation-models>) gives a usage-security
 architecture for foundation models, with four deployments ordered by autonomy, seven policy-enforcement points
 for agents and a graduated L1-L5 response ladder.
 

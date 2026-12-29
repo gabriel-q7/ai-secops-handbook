@@ -37,7 +37,7 @@ come from the project itself and a synthetic test.
 - Rule library of 7,409 rules, 3,027 cleared to run (at article time).
 - Synthetic test: 1,000 alerts grouped into 755 incidents (24.5% fewer) without merging unrelated rules.
 - The article notes no deployment telemetry and no validation of the rule library against simulated attacks.
-- Repository: https://github.com/beenuar/AiSOC.
+- Repository: <https://github.com/beenuar/AiSOC>.
 
 ## Limitations
 
